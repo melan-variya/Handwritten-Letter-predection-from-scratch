@@ -1,0 +1,7 @@
+# Security & Sensitive files
+key
+key.pub
+
+* text=auto
+*.ipynb text eol=lf
+*.py text eol=lf
